@@ -66,7 +66,7 @@ The extension works in Chrome 116 or newer, and in other Chromium browsers (Edge
 
 **From a release (no tools needed)**
 
-1. Download `reddit-thread-exporter-v1.3.0.zip` from the [latest release](https://github.com/AleksKamb/reddit-thread-exporter/releases/latest) and unzip it.
+1. Download `reddit-thread-exporter-v<version>.zip` from the [latest release](https://github.com/AleksKamb/reddit-thread-exporter/releases/latest) and unzip it. Choose the packaged extension under **Assets**, not **Source code (zip)**.
 2. Open `chrome://extensions` and turn on **Developer mode** (top right).
 3. Click **Load unpacked** and select the unzipped folder.
 4. Pin the extension from the puzzle-piece menu so the button is always one click away.
